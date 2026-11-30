@@ -1,7 +1,7 @@
 # Video 01 – Google Search Results as JSON with SerpApi (Ruby + JavaScript)
 
-Video: <YouTube link>
-Blog: <dev.to link>
+Video: https://youtu.be/atPrF4A5EOc
+Blog: https://dev.to/divyanshu_kumar_0704/serpapi-tutorial-in-hindi-google-search-results-ko-json-mein-kaise-laayein-ruby-javascript-1np2
 
 ## Setup
 
