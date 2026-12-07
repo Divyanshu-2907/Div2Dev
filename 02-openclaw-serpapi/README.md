@@ -2,7 +2,7 @@
 
 Setup notes and commands from the Div2Dev video **"OpenClaw + SerpApi Tutorial in Hindi | AI Agent ko Live Google Search Do"**.
 
-Video: [YouTube link]
+Video: https://youtu.be/6ZGuRYKRtTo
 
 We connect [OpenClaw](https://openclaw.ai) (an open-source AI agent that runs on your machine) to [SerpApi's official OpenClaw plugin](https://serpapi.com/blog/introducing-serpapis-openclaw-agent-plugin/), so the agent can search live Google data: flights, jobs, weather and more.
 
@@ -132,4 +132,4 @@ Click **Used tools** under each answer to see which SerpApi tool the agent calle
 - SerpApi OpenClaw plugin (official blog): https://serpapi.com/blog/introducing-serpapis-openclaw-agent-plugin/
 - OpenClaw: https://openclaw.ai
 - OpenRouter model: https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free
-- Previous video (SerpApi with Ruby and JavaScript): [link]
+- Previous video (SerpApi with Ruby and JavaScript): https://youtu.be/atPrF4A5EOc

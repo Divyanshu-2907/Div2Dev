@@ -8,8 +8,8 @@ YouTube: [channel link]
 
 | # | Topic | Folder | Video |
 |---|-------|--------|-------|
-| 01 | SerpApi Google search results as JSON, with Ruby and JavaScript | [01-serpapi-google-json](./01-serpapi-google-json) | [YouTube link] |
-| 02 | OpenClaw AI agent + SerpApi plugin setup (WSL, OpenRouter free model) | [02-openclaw-serpapi](./02-openclaw-serpapi) | [YouTube link] |
+| 01 | SerpApi Google search results as JSON, with Ruby and JavaScript | [01-serpapi-google-json](./01-serpapi-google-json) | https://youtu.be/atPrF4A5EOc |
+| 02 | OpenClaw AI agent + SerpApi plugin setup (WSL, OpenRouter free model) | [02-openclaw-serpapi](./02-openclaw-serpapi) | https://youtu.be/6ZGuRYKRtTo |
 
 ## How to use
 
