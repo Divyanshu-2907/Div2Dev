@@ -2,7 +2,7 @@
 
 Code for my Hindi/Hinglish coding tutorials on YouTube (APIs, backend, Ruby on Rails, Node.js, real projects).
 
-YouTube: [channel link]
+YouTube: https://www.youtube.com/@Div2Dev
 
 ## Videos
 
